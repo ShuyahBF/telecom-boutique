@@ -158,3 +158,16 @@ Cette méthode s'applique à TOUTES les plateformes et à tout projet à venir, 
   d'attention, reste à faire. Jamais de secret (clé, mot de passe, chaîne de connexion) dans l'e-mail.
 - Charger l'outil Gmail avec ToolSearch AVANT de dire qu'il manque ; s'il est vraiment indisponible, le dire dans le chat et ne pas clore la livraison.
 
+
+## Ergonomie et convivialité (recommandations du propriétaire, 01/12/2026 : « étends les règles d'ergonomie aux autres dépôts en respectant la charte graphique »)
+- **Saisie assistée, jamais bloquée** : tout champ dont les valeurs courantes sont connues (fabricant, modèle, catégorie, ville, motif…) propose des suggestions dans la liste du champ, mais accepte une saisie libre ;
+  un choix connu pré-remplit les champs liés SANS écraser ce que l'utilisateur a déjà saisi. Ce que les utilisateurs saisissent peut enrichir le référentiel (noms seulement, jamais de donnée personnelle ni d'un autre client).
+- **Listes** : liste finie = liste déroulante (règle 10) ; plus d'une dizaine d'options = liste déroulante (choisir puis configurer l'élément), jamais toutes les options empilées sur la page.
+- **Import de données externes** : action explicite d'un administrateur en trois temps — chercher, cocher, importer ; jamais d'import en bloc aveugle ; toast « … en cours » puis résultat (règle 17).
+- **Nouvelle version** : un bandeau prévient l'utilisateur dès qu'une version plus récente est déployée (la page compare la version chargée à la version déployée — route de version ou fichier `version.json` du build — toutes les 5 minutes et au retour sur l'onglet),
+  avec « Actualiser maintenant » / « Plus tard » ; personne ne reste sur une page périmée sans le savoir.
+- **Une fenêtre, un geste** : « Nouveau … » dans l'en-tête de page, crayon dans la ligne, UNE fenêtre pour créer ET modifier, onglets pour les fiches riches ; pictogrammes expressifs plutôt que gros boutons ; modales dimensionnées (règle 11).
+- **Fenêtres de création et de modification** (règle 16) : bandeau d'en-tête avec pastille de pictogramme colorée et titre, sections à liseré de couleur, libellés AU-DESSUS des champs, pictogramme dans chaque champ, astérisque sur les champs obligatoires,
+  aide sous le champ, focus coloré, pied avec « Modifié, non enregistré » (règle 15). Pas de formulaire nu ni de champs sans mise en valeur ; les écrans existants suivent lot par lot, tout écran créé ou retouché applique la règle.
+- **Outils et scripts livrés** : compte rendu concis (ce que fait l'outil, pas le détail de l'implémentation) pour garder une vue d'ensemble.
+- **Charte graphique de CE dépôt** (ne jamais reprendre celle d'une autre plateforme, par exemple GeMAO : graphite / blanc / orange) : charte adLyn du `frontend/tailwind.config.js` — `primary` (#1668e3 : boutons, liens, pastilles), `primary-dark` (survol), `accent` (#0b7a5d, « monnaie » : prix, valeurs), `ink` (#121a2c, bleu nuit du logo : bandeaux d'en-tête de fenêtre) et l'échelle sombre `ink-950…600` ; gris = `slate`. Les pages prennent la charte par les noms de couleurs : ne rien écrire en dur.
