@@ -178,3 +178,10 @@ Cette méthode s'applique à TOUTES les plateformes et à tout projet à venir, 
 - On ne parallélise PAS ce qui dépend d'un résultat précédent, ni des écritures qui doivent rester ordonnées (numérotation, solde, transaction) ; deux écritures sur la même fiche restent en série.
 - Un code existant que l'on retouche et qui enchaîne des lectures indépendantes est parallélisé au passage. Modèles : `backend/consignes_stats.py` (6 lectures ensemble), `routes/liluvine_wa_autoreply.py` (contexte du compte + RAG métier, base de connaissances + mémoire Qdrant, lectures de consignes).
 - Cette règle prolonge la règle 7 (chargement des pages et gros calculs) : elle vaut pour TOUTES les plateformes, existantes ou à venir.
+
+## Onglets : onglet actif mis en valeur (règle du propriétaire, 15/12/2026 : « Pour les onglets j'avais fait une règle sur Loois hier. Il faut la généraliser »)
+- Sur TOUTES les plateformes et applications (web, WinForms, Android), dans tout jeu d'onglets : l'onglet ACTIF, et lui seul, a une police BLANCHE EN GRAS sur fond BLEU MARINE (`#0A1E3D`),
+  avec un petit trait de couleur sous son texte (seulement sous le texte de l'onglet actif, pas sur toute la largeur de la barre). Les autres onglets restent sobres (texte foncé, fond clair ou transparent).
+- Mise en œuvre globale, une seule fois par plateforme : web = feuille de style générale (onglet actif = `aria-selected="true"` ou `data-state="active"` sur `role="tab"`) ;
+  WinForms = dessin de l'onglet par le programme (modèle : Loois `FormControleVentes.StyliserOnglets`, 14/12/2026). Modèle web : ALBARKA (`ShuyahBF/albarka-portal`) `frontend/src/index.css` (lot 134).
+- Tout écran créé ou retouché applique la règle ; les écrans existants suivent lot par lot.
